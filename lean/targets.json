@@ -24,6 +24,30 @@
           "value": "本题询问该精确有理数和是否在自变量大于一时取到整数值。"
         }
       },
+      "review": {
+        "boundary_cases": "The strict bound excludes zero and one. One would give the exact value one because it has exactly one positive divisor. Every divisor sum used in the reciprocal contains a positive contribution from the divisor one.",
+        "correspondence": {
+          "conclusion": "There exists an argument in the stated domain whose exact rational sum equals the image of some integer in the rationals.",
+          "correspondence": "The outer finite sum and the first divisor power sum implement the two divisor operations. The existential natural argument and integer value implement the original yes or no question in its affirmative direction.",
+          "definitions": "The divisor sum of a positive divisor adds its positive divisors. The outer sum adds the reciprocal of each such divisor sum over all positive divisors of the argument.",
+          "hypotheses": "The argument is strictly greater than one. Both divisor sets use positive integers, and reciprocals and their sum are computed in the rationals.",
+          "reviewer": "site-review-ZpFf0Vk-5xVbMiPxh1XBzBRI0IbJP-7629lAtgEJ8YE",
+          "scope": "This audit covers the independently posed integrality question. The neighboring common minimum conjecture and the candidate sequence minima have their own source comments.",
+          "source_statement": "The unsigned opening comment of the OEIS entry asks whether the sum of reciprocals of divisor sums is an integer for some argument strictly greater than one."
+        },
+        "dependencies": "The target imports Mathlib. The finite divisor set and the arithmetic function for first power divisor sums provide the definitions, and the integer and rational types provide exact equality after embedding.",
+        "domains": "The admissible argument is a natural number above one. Both summations range over positive divisors. The value of the sum is rational and the value witness is an integer.",
+        "evidence": {
+          "audit_sha256": "de8b8a8ca13d597f39cf668d164bfb46ecbdd99a0d00d65022d59a24ac435623",
+          "owner_pull_request": 1,
+          "proposal_sha256": "1fe0aa399cc5755a0364391ba3c92dd5dafcdf77eece813b83f5a01e9033266f"
+        },
+        "nonvacuity": "Two is an admissible argument with positive divisors one and two. Its sum is four thirds, illustrating both the nonempty argument domain and the need for a separate integrality condition.",
+        "preparer": "site-publication-60fe6355eca08a284c3db746254cfc429bf637eb",
+        "reviewer": "site-review-ZpFf0Vk-5xVbMiPxh1XBzBRI0IbJP-7629lAtgEJ8YE",
+        "source_sha256": "a4b15c0c3dfc755262e34c3a149acada591323031e682b0ebdbc9bb4c75fc963",
+        "target_digest": "f68623ca3864ffd602dba267416707aca6f0e00e299bd6fa79dcc8087015eefe"
+      },
       "source": {
         "authors": [
           "Jaroslav Krizek"
@@ -34,7 +58,7 @@
         "revision": "60fe6355eca08a284c3db746254cfc429bf637eb",
         "sha256": "a4b15c0c3dfc755262e34c3a149acada591323031e682b0ebdbc9bb4c75fc963"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "f68623ca3864ffd602dba267416707aca6f0e00e299bd6fa79dcc8087015eefe"
     }
   }
