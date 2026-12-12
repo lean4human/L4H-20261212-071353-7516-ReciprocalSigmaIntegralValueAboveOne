@@ -1,0 +1,49 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At argument one, the only divisor is one and the sum equals one. The existential clause excludes that argument by the strict lower bound.",
+      "clause": "reciprocal-divisor-sum",
+      "conclusion": "The defined function is the reciprocal divisor sum used in the original question. It retains the exact value used to test integrality.",
+      "definitions": "The first divisor power sum adds each positive divisor to the first power. The finite outer sum takes the reciprocal of the rational image of each resulting divisor sum.",
+      "dependencies": "Mathlib supplies the finite set of positive natural divisors, the first divisor power sum, and exact division and summation in the rational numbers.",
+      "hypotheses": "Both summations are used at positive inputs, and divisor one makes every reciprocal denominator positive. The result of the outer sum is rational.",
+      "nonvacuity": "For the admissible argument two the divisor set contains one and two, whose divisor sums are one and three. This yields the rational value four thirds.",
+      "quantifiers": "For each positive argument, the outer sum ranges over every positive divisor of that argument. The inner divisor sum ranges over all positive divisors of each such divisor.",
+      "scope_and_credit": "The reciprocal sum occurs in the unsigned opening question of the entry authored by Jaroslav Krizek. Robert Israel explicitly writes the same function later in his signed comment.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The lower bound excludes zero and one. The divisor set at zero therefore plays no role, and the value one at argument one is outside the question.",
+      "clause": "positive-divisors-and-rational-domain",
+      "conclusion": "Using exact rational arithmetic preserves the source sum and makes it possible to test equality with an embedded integer at the exact value.",
+      "definitions": "A finite natural divisor set supplies the positive divisors of the argument. The denominator is the sum of a divisor’s positive divisors and is cast to the rational numbers before division.",
+      "dependencies": "Mathlib provides the natural divisor set, the arithmetic function for first power sums of divisors, and exact rational arithmetic for the reciprocal and sum.",
+      "hypotheses": "The original comment requires the argument to be strictly greater than one. This implies positivity of the argument, and all its positive divisors have nonzero divisor sums.",
+      "nonvacuity": "The argument two satisfies the strict bound and leads to finite sums with positive denominators. This checks the admissible domain independently of the requested witness.",
+      "quantifiers": "The argument is chosen among natural numbers strictly above one. Each divisor used in the two summations is a positive natural number.",
+      "scope_and_credit": "The strict bound is in the unsigned opening question on the entry credited to Jaroslav Krizek. The divisors and rational arithmetic make the terms of that question explicit.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The argument one yields one and is explicitly outside the question. The strict lower bound includes two and all larger natural numbers.",
+      "clause": "existence-of-an-exact-integer-value",
+      "conclusion": "The affirmative proposition requires an admissible argument whose exact sum equals an integer. Its negation asserts that every admissible argument has a noninteger sum.",
+      "definitions": "Integrality of the exact rational sum means equality in the rationals with the canonical image of an integer. The sum is defined over the positive divisors.",
+      "dependencies": "The conclusion uses the preceding rational definition and the canonical embedding of integers into the rationals supplied by Mathlib.",
+      "hypotheses": "The single explicit bound on the argument is strict comparison with one. The source leaves the argument unbounded and all allowed prime factorizations in scope.",
+      "nonvacuity": "Two satisfies the domain condition and has reciprocal sum four thirds. An admissible argument therefore need not supply an integer witness.",
+      "quantifiers": "The affirmative question existentially chooses a natural argument with no upper bound and then existentially chooses an integer value. The integer witness can depend on the argument.",
+      "scope_and_credit": "The proposition answers the independent unsigned opening question in the OEIS entry authored by Jaroslav Krizek. The following comment poses the common minimum conjecture separately.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "1fe0aa399cc5755a0364391ba3c92dd5dafcdf77eece813b83f5a01e9033266f",
+  "repository": "lean4human/L4H-20261212-071353-7516-ReciprocalSigmaIntegralValueAboveOne",
+  "reviewer_operation": "site-review-ZpFf0Vk-5xVbMiPxh1XBzBRI0IbJP-7629lAtgEJ8YE",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The complete question is the single unsigned opening comment asking whether the reciprocal divisor sum takes an exact integer value at an argument strictly greater than one. The three clauses cover the two divisor sums as a definition, positive inputs and rational arithmetic, and the strict bound with both existential witnesses. The next comment asks about the least argument at each floor level and threshold. The later signed comments propose particular sequence minima. These comments each have their own mathematical scope.",
+  "source_digest": "a4b15c0c3dfc755262e34c3a149acada591323031e682b0ebdbc9bb4c75fc963",
+  "target_id": "proposition"
+}
