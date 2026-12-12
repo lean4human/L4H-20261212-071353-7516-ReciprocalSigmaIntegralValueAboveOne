@@ -9,5 +9,33 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261212-071353-7516-ReciprocalSigmaIntegralValueAboveOne",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For a positive integer $k$, define\n\n$$\\sigma(d)=\\sum_{e\\mid d}e,\\qquad g(k)=\\sum_{d\\mid k}\\frac{1}{\\sigma(d)}.$$\n\nDoes there exist an integer $k>1$ for which $g(k)$ is an integer?",
+          "title": "Integer values of reciprocal divisor-sum totals above one",
+          "value": "The question asks whether the exact rational divisor sum attains an integer at an argument greater than one."
+        },
+        "zh": {
+          "statement": "对正整数 $k$，定义\n\n$$\\sigma(d)=\\sum_{e\\mid d}e,\\qquad g(k)=\\sum_{d\\mid k}\\frac{1}{\\sigma(d)}.$$\n\n是否存在整数 $k>1$，使得 $g(k)$ 是整数？",
+          "title": "自变量大于一时约数和倒数总和的整数值",
+          "value": "本题询问该精确有理数和是否在自变量大于一时取到整数值。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Jaroslav Krizek"
+        ],
+        "locator": "Comments, the question asking whether the sum is an integer at an argument greater than one.",
+        "path": "README.md",
+        "prior_credit": "The question appears in the unsigned opening comments of Jaroslav Krizek’s entry.",
+        "revision": "60fe6355eca08a284c3db746254cfc429bf637eb",
+        "sha256": "a4b15c0c3dfc755262e34c3a149acada591323031e682b0ebdbc9bb4c75fc963"
+      },
+      "state": "preparing",
+      "target_digest": "f68623ca3864ffd602dba267416707aca6f0e00e299bd6fa79dcc8087015eefe"
+    }
+  }
 }
